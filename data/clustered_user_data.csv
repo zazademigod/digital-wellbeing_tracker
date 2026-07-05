@@ -1,0 +1,121 @@
+User_ID,App_Category,Minutes_Spent,Risk_Group,Risk_Label
+1,Productivity,15,2,Low usage
+2,Productivity,284,1,High usage
+3,Education,149,0,Moderate usage
+4,Education,297,1,High usage
+5,Productivity,268,1,High usage
+6,Education,103,2,Low usage
+7,Education,279,1,High usage
+8,Productivity,182,0,Moderate usage
+9,Education,241,1,High usage
+10,Games,223,1,High usage
+11,Education,87,2,Low usage
+12,Education,291,1,High usage
+13,Games,295,1,High usage
+14,Productivity,26,2,Low usage
+15,Education,65,2,Low usage
+16,Games,225,1,High usage
+17,Education,13,2,Low usage
+18,Productivity,19,2,Low usage
+19,Productivity,274,1,High usage
+20,Health & Fitness,21,2,Low usage
+21,Games,205,0,Moderate usage
+22,Health & Fitness,224,1,High usage
+23,Productivity,139,0,Moderate usage
+24,Social,170,0,Moderate usage
+25,Games,88,2,Low usage
+26,Health & Fitness,171,0,Moderate usage
+27,Health & Fitness,70,2,Low usage
+28,Health & Fitness,177,0,Moderate usage
+29,Games,25,2,Low usage
+30,Games,109,2,Low usage
+31,Health & Fitness,219,1,High usage
+32,Productivity,29,2,Low usage
+33,Social,144,0,Moderate usage
+34,Games,202,0,Moderate usage
+35,Health & Fitness,272,1,High usage
+36,Education,134,0,Moderate usage
+37,Games,195,0,Moderate usage
+38,Social,107,2,Low usage
+39,Education,273,1,High usage
+40,Games,124,0,Moderate usage
+41,Games,287,1,High usage
+42,Education,15,2,Low usage
+43,Social,12,2,Low usage
+44,Social,212,1,High usage
+45,Games,105,2,Low usage
+46,Education,73,2,Low usage
+47,Social,61,2,Low usage
+48,Social,188,0,Moderate usage
+49,Social,178,0,Moderate usage
+50,Education,243,1,High usage
+51,Games,245,1,High usage
+52,Productivity,117,0,Moderate usage
+53,Games,126,0,Moderate usage
+54,Education,296,1,High usage
+55,Education,192,0,Moderate usage
+56,Productivity,133,0,Moderate usage
+57,Social,299,1,High usage
+58,Health & Fitness,92,2,Low usage
+59,Education,260,1,High usage
+60,Productivity,185,0,Moderate usage
+61,Games,278,1,High usage
+62,Health & Fitness,26,2,Low usage
+63,Health & Fitness,233,1,High usage
+64,Social,126,0,Moderate usage
+65,Social,43,2,Low usage
+66,Games,49,2,Low usage
+67,Games,95,2,Low usage
+68,Social,249,1,High usage
+69,Health & Fitness,192,0,Moderate usage
+70,Education,123,0,Moderate usage
+71,Education,90,2,Low usage
+72,Health & Fitness,69,2,Low usage
+73,Games,201,0,Moderate usage
+74,Productivity,172,0,Moderate usage
+75,Productivity,142,0,Moderate usage
+76,Games,60,2,Low usage
+77,Games,18,2,Low usage
+78,Social,50,2,Low usage
+79,Health & Fitness,100,2,Low usage
+80,Social,180,0,Moderate usage
+81,Productivity,278,1,High usage
+82,Games,58,2,Low usage
+83,Education,229,1,High usage
+84,Health & Fitness,163,0,Moderate usage
+85,Games,217,1,High usage
+86,Health & Fitness,42,2,Low usage
+87,Social,192,0,Moderate usage
+88,Games,96,2,Low usage
+89,Education,84,2,Low usage
+90,Social,226,1,High usage
+91,Social,149,0,Moderate usage
+92,Productivity,197,0,Moderate usage
+93,Social,57,2,Low usage
+94,Games,237,1,High usage
+95,Social,97,2,Low usage
+96,Productivity,188,0,Moderate usage
+97,Games,229,1,High usage
+98,Health & Fitness,177,0,Moderate usage
+99,Social,197,0,Moderate usage
+100,Productivity,219,1,High usage
+101,Social,19,2,Low usage
+102,Games,193,0,Moderate usage
+103,Productivity,261,1,High usage
+104,Education,67,2,Low usage
+105,Social,105,2,Low usage
+106,Education,126,0,Moderate usage
+107,Education,57,2,Low usage
+108,Games,64,2,Low usage
+109,Games,46,2,Low usage
+110,Education,184,0,Moderate usage
+111,Productivity,223,1,High usage
+112,Health & Fitness,270,1,High usage
+113,Education,259,1,High usage
+114,Productivity,72,2,Low usage
+115,Games,254,1,High usage
+116,Education,56,2,Low usage
+117,Games,139,0,Moderate usage
+118,Social,255,1,High usage
+119,Social,188,0,Moderate usage
+120,Social,128,0,Moderate usage

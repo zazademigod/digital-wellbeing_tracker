@@ -1,0 +1,121 @@
+User_ID,App_Category,Minutes_Spent,Risk_Group,Risk_Label,Intervention
+1,Productivity,15,2,Low usage,No action needed
+2,Productivity,284,1,High usage,BLOCK APP: Productivity limit has been exceeded
+3,Education,149,0,Moderate usage,SEND NUDGE: Time to take a quick break from Education
+4,Education,297,1,High usage,BLOCK APP: Education limit has been exceeded
+5,Productivity,268,1,High usage,BLOCK APP: Productivity limit has been exceeded
+6,Education,103,2,Low usage,No action needed
+7,Education,279,1,High usage,BLOCK APP: Education limit has been exceeded
+8,Productivity,182,0,Moderate usage,SEND NUDGE: Time to take a quick break from Productivity
+9,Education,241,1,High usage,BLOCK APP: Education limit has been exceeded
+10,Games,223,1,High usage,SEND WARNING: Approaching severe addiction limit
+11,Education,87,2,Low usage,No action needed
+12,Education,291,1,High usage,BLOCK APP: Education limit has been exceeded
+13,Games,295,1,High usage,BLOCK APP: Games limit has been exceeded
+14,Productivity,26,2,Low usage,No action needed
+15,Education,65,2,Low usage,No action needed
+16,Games,225,1,High usage,SEND WARNING: Approaching severe addiction limit
+17,Education,13,2,Low usage,No action needed
+18,Productivity,19,2,Low usage,No action needed
+19,Productivity,274,1,High usage,BLOCK APP: Productivity limit has been exceeded
+20,Health & Fitness,21,2,Low usage,No action needed
+21,Games,205,0,Moderate usage,SEND NUDGE: Time to take a quick break from Games
+22,Health & Fitness,224,1,High usage,SEND WARNING: Approaching severe addiction limit
+23,Productivity,139,0,Moderate usage,SEND NUDGE: Time to take a quick break from Productivity
+24,Social,170,0,Moderate usage,SEND NUDGE: Time to take a quick break from Social
+25,Games,88,2,Low usage,No action needed
+26,Health & Fitness,171,0,Moderate usage,SEND NUDGE: Time to take a quick break from Health & Fitness
+27,Health & Fitness,70,2,Low usage,No action needed
+28,Health & Fitness,177,0,Moderate usage,SEND NUDGE: Time to take a quick break from Health & Fitness
+29,Games,25,2,Low usage,No action needed
+30,Games,109,2,Low usage,No action needed
+31,Health & Fitness,219,1,High usage,SEND WARNING: Approaching severe addiction limit
+32,Productivity,29,2,Low usage,No action needed
+33,Social,144,0,Moderate usage,SEND NUDGE: Time to take a quick break from Social
+34,Games,202,0,Moderate usage,SEND NUDGE: Time to take a quick break from Games
+35,Health & Fitness,272,1,High usage,BLOCK APP: Health & Fitness limit has been exceeded
+36,Education,134,0,Moderate usage,SEND NUDGE: Time to take a quick break from Education
+37,Games,195,0,Moderate usage,SEND NUDGE: Time to take a quick break from Games
+38,Social,107,2,Low usage,No action needed
+39,Education,273,1,High usage,BLOCK APP: Education limit has been exceeded
+40,Games,124,0,Moderate usage,SEND NUDGE: Time to take a quick break from Games
+41,Games,287,1,High usage,BLOCK APP: Games limit has been exceeded
+42,Education,15,2,Low usage,No action needed
+43,Social,12,2,Low usage,No action needed
+44,Social,212,1,High usage,SEND WARNING: Approaching severe addiction limit
+45,Games,105,2,Low usage,No action needed
+46,Education,73,2,Low usage,No action needed
+47,Social,61,2,Low usage,No action needed
+48,Social,188,0,Moderate usage,SEND NUDGE: Time to take a quick break from Social
+49,Social,178,0,Moderate usage,SEND NUDGE: Time to take a quick break from Social
+50,Education,243,1,High usage,BLOCK APP: Education limit has been exceeded
+51,Games,245,1,High usage,BLOCK APP: Games limit has been exceeded
+52,Productivity,117,0,Moderate usage,No action
+53,Games,126,0,Moderate usage,SEND NUDGE: Time to take a quick break from Games
+54,Education,296,1,High usage,BLOCK APP: Education limit has been exceeded
+55,Education,192,0,Moderate usage,SEND NUDGE: Time to take a quick break from Education
+56,Productivity,133,0,Moderate usage,SEND NUDGE: Time to take a quick break from Productivity
+57,Social,299,1,High usage,BLOCK APP: Social limit has been exceeded
+58,Health & Fitness,92,2,Low usage,No action needed
+59,Education,260,1,High usage,BLOCK APP: Education limit has been exceeded
+60,Productivity,185,0,Moderate usage,SEND NUDGE: Time to take a quick break from Productivity
+61,Games,278,1,High usage,BLOCK APP: Games limit has been exceeded
+62,Health & Fitness,26,2,Low usage,No action needed
+63,Health & Fitness,233,1,High usage,SEND WARNING: Approaching severe addiction limit
+64,Social,126,0,Moderate usage,SEND NUDGE: Time to take a quick break from Social
+65,Social,43,2,Low usage,No action needed
+66,Games,49,2,Low usage,No action needed
+67,Games,95,2,Low usage,No action needed
+68,Social,249,1,High usage,BLOCK APP: Social limit has been exceeded
+69,Health & Fitness,192,0,Moderate usage,SEND NUDGE: Time to take a quick break from Health & Fitness
+70,Education,123,0,Moderate usage,SEND NUDGE: Time to take a quick break from Education
+71,Education,90,2,Low usage,No action needed
+72,Health & Fitness,69,2,Low usage,No action needed
+73,Games,201,0,Moderate usage,SEND NUDGE: Time to take a quick break from Games
+74,Productivity,172,0,Moderate usage,SEND NUDGE: Time to take a quick break from Productivity
+75,Productivity,142,0,Moderate usage,SEND NUDGE: Time to take a quick break from Productivity
+76,Games,60,2,Low usage,No action needed
+77,Games,18,2,Low usage,No action needed
+78,Social,50,2,Low usage,No action needed
+79,Health & Fitness,100,2,Low usage,No action needed
+80,Social,180,0,Moderate usage,SEND NUDGE: Time to take a quick break from Social
+81,Productivity,278,1,High usage,BLOCK APP: Productivity limit has been exceeded
+82,Games,58,2,Low usage,No action needed
+83,Education,229,1,High usage,SEND WARNING: Approaching severe addiction limit
+84,Health & Fitness,163,0,Moderate usage,SEND NUDGE: Time to take a quick break from Health & Fitness
+85,Games,217,1,High usage,SEND WARNING: Approaching severe addiction limit
+86,Health & Fitness,42,2,Low usage,No action needed
+87,Social,192,0,Moderate usage,SEND NUDGE: Time to take a quick break from Social
+88,Games,96,2,Low usage,No action needed
+89,Education,84,2,Low usage,No action needed
+90,Social,226,1,High usage,SEND WARNING: Approaching severe addiction limit
+91,Social,149,0,Moderate usage,SEND NUDGE: Time to take a quick break from Social
+92,Productivity,197,0,Moderate usage,SEND NUDGE: Time to take a quick break from Productivity
+93,Social,57,2,Low usage,No action needed
+94,Games,237,1,High usage,SEND WARNING: Approaching severe addiction limit
+95,Social,97,2,Low usage,No action needed
+96,Productivity,188,0,Moderate usage,SEND NUDGE: Time to take a quick break from Productivity
+97,Games,229,1,High usage,SEND WARNING: Approaching severe addiction limit
+98,Health & Fitness,177,0,Moderate usage,SEND NUDGE: Time to take a quick break from Health & Fitness
+99,Social,197,0,Moderate usage,SEND NUDGE: Time to take a quick break from Social
+100,Productivity,219,1,High usage,SEND WARNING: Approaching severe addiction limit
+101,Social,19,2,Low usage,No action needed
+102,Games,193,0,Moderate usage,SEND NUDGE: Time to take a quick break from Games
+103,Productivity,261,1,High usage,BLOCK APP: Productivity limit has been exceeded
+104,Education,67,2,Low usage,No action needed
+105,Social,105,2,Low usage,No action needed
+106,Education,126,0,Moderate usage,SEND NUDGE: Time to take a quick break from Education
+107,Education,57,2,Low usage,No action needed
+108,Games,64,2,Low usage,No action needed
+109,Games,46,2,Low usage,No action needed
+110,Education,184,0,Moderate usage,SEND NUDGE: Time to take a quick break from Education
+111,Productivity,223,1,High usage,SEND WARNING: Approaching severe addiction limit
+112,Health & Fitness,270,1,High usage,BLOCK APP: Health & Fitness limit has been exceeded
+113,Education,259,1,High usage,BLOCK APP: Education limit has been exceeded
+114,Productivity,72,2,Low usage,No action needed
+115,Games,254,1,High usage,BLOCK APP: Games limit has been exceeded
+116,Education,56,2,Low usage,No action needed
+117,Games,139,0,Moderate usage,SEND NUDGE: Time to take a quick break from Games
+118,Social,255,1,High usage,BLOCK APP: Social limit has been exceeded
+119,Social,188,0,Moderate usage,SEND NUDGE: Time to take a quick break from Social
+120,Social,128,0,Moderate usage,SEND NUDGE: Time to take a quick break from Social
