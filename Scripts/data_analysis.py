@@ -1,6 +1,6 @@
 import pandas as pd
 
-path = '..\data\User_app_usage_stats.csv'
+path = '../data/User_app_usage_stats.csv'
 df = pd.read_csv(path)
 
 #calculating the average screen time by minutes

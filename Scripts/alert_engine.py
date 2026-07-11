@@ -1,6 +1,6 @@
 import pandas as pd
 
-path = "..\data\clustered_user_data.csv"
+path = "../data/clustered_user_data.csv"
 df = pd.read_csv(path)
 
 #defining the interventiono logic
