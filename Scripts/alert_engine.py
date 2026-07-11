@@ -1,6 +1,7 @@
 import pandas as pd
 
-df = pd.read_csv('clustered_user_data.csv')
+path = "..\data\clustered_user_data.csv"
+df = pd.read_csv(path)
 
 #defining the interventiono logic
 def intervention_trigger(row):
