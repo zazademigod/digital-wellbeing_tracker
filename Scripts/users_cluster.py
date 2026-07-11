@@ -1,7 +1,8 @@
 import pandas as pd
 from sklearn.cluster import KMeans
 
-df = pd.read_csv('User_app_usage_stats.csv')
+path = '..\Scripts\User_app_usage_stats.csv'
+df = pd.read_csv(path)
 
 X = df[['Minutes_Spent']]
 
